@@ -1,5 +1,6 @@
 package in.omkaleshvar;
 
+import in.strikes.CartService;
 import org.springframework.context.ApplicationContext;
 import org.springframework.context.annotation.AnnotationConfigApplicationContext;
 
@@ -10,6 +11,9 @@ public class Main {
         ApplicationContext  context = new AnnotationConfigApplicationContext(AppConfig.class );
           OrderService order = context.getBean(OrderService.class);
           order.placeOrder();
+
+//        CartService cs =  context.getBean(CartService.class);
+//        cs.addToCart();
 
 //          PaymentService payment = context.getBean(PaymentService.class);
 //          payment.pay();
@@ -25,11 +29,11 @@ public class Main {
 //         Class<Student> c1 = Student.class;
     }
 }
-//class Student {
+ // class Student {
 //    private String name;
 //    private int age;
 //
-//    public Student(){
+//    public Student(){ 
 //
 //    }
 //    public void getAttendence(){
